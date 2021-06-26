@@ -32,7 +32,7 @@ Dentro del archivo encontraras las siguientes opciones:
 <br>
 
 ## Menú Selección Crypto
-Todos los menús de opciones son muy institutitos y fáciles de utilizar.
+Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
 
 ![Menú Coin - GreeNTools](https://i.ibb.co/z53JgxW/menu-coin.jpg)
 
