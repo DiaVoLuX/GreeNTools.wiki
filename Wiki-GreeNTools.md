@@ -123,7 +123,7 @@ Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
 
 <br>
 
-## Menu Check Plots
+## Menú Check Plots
 
 ![Menú Plots Check - GreeNTools](https://i.ibb.co/NWCb26Y/menu-plots.jpg)
 
