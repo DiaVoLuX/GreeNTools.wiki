@@ -29,18 +29,27 @@ Dentro del archivo encontraras las siguientes opciones:
 
 ` ChainGreen = [Version_ChainGreen_Instalada] `
 
+` ChiaRose= [Version_ChiaRose_Instalada] `
+
+` Goji = [Version_Goji_Instalada] `
+
+#### [PATH]
+` Spare = [Ubicacion_Carpeta_Spare] ` Ejemplo: _C:/Spare-win32-x64_
+
 <br>
 
 ## Menú Selección Crypto
 Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
 
-![Menú Coin - GreeNTools](https://i.ibb.co/z53JgxW/menu-coin.jpg)
+![Menú Coin - GreeNTools](https://i.ibb.co/G7zTq9w/menu-coin.jpg)
 
  **OPCIONES:**
  `1. CHIA`
  `2. FLAX`
  `3. CHAINGREEN`
- `4. SPARE (No disponible)`
+ `4. SPARE`
+ `5. CHIAROSE`
+ `6. GOJI`
  `X. Salir`
 
 **Nota**: Si no se especifica la opción, se utilizara la opción por defecto especificada en el archivo `Config.ini`
@@ -59,7 +68,7 @@ Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
 
  `3. Sumario` _Muestra estadísticas, sincronización del Nodo, estado de la Wallet..._
 
- `4. Ver Wallet` _Muestra el saldo de la cartera._
+ `4. Ver Wallet` _Menú de Opciones Wallet._
 
  `5. Status Nodo` _Muestra las conexiones del NODO._
 
@@ -73,9 +82,27 @@ Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
 
 <br>
 
+## Menú Wallet
+
+![Menú Wallet - GreeNTools](https://i.ibb.co/zft6vP9/menu-wallet.jpg)
+
+**OPCIONES:**
+
+`4.1. Start Wallet` _Inicia el Nodo y la Wallet._
+
+`4.2. Stop Wallet` _Finaliza el servicio de la Wallet._
+
+`4.3. Status Wallet` _Muestra el saldo de la cartera._
+
+`4.4. Últimas Transacciones` _Muestra las ultimas transacciones realizadas._
+
+`4.5. Volver Atrás` _Vuelve al Menú Principal._
+
+<br>
+
 ## Menú Logs
 
-![Menu Logs - GreeNTools](https://i.ibb.co/w4vX5y7/menu-logs.jpg)
+![Menú Logs - GreeNTools](https://i.ibb.co/w4vX5y7/menu-logs.jpg)
 
  **OPCIONES:**
 
@@ -143,6 +170,7 @@ Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
 
 ### Próximas Mejoras
 
+- Compatibilidad con más Coins.
 - Integración Ploteador.
 - Integración Cargador de Nodos.
 
