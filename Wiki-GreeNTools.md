@@ -33,6 +33,9 @@ Dentro del archivo encontraras las siguientes opciones:
 
 ` Goji = [Version_Goji_Instalada] `
 
+` Seno = [Version_Seno_Instalada] `
+
+
 #### [PATH]
 ` Spare = [Ubicacion_Carpeta_Spare] ` Ejemplo: _C:/Spare-win32-x64_
 
@@ -50,6 +53,7 @@ Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
  `4. SPARE`
  `5. CHIAROSE`
  `6. GOJI`
+ `7. SENO`
  `X. Salir`
 
 **Nota**: Si no se especifica la opción, se utilizara la opción por defecto especificada en el archivo `Config.ini`
@@ -68,7 +72,7 @@ Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
 
  `3. Sumario` _Muestra estadísticas, sincronización del Nodo, estado de la Wallet..._
 
- `4. Ver Wallet` _Menú de Opciones Wallet._
+ `4. Wallet` _Menú de Opciones Wallet._
 
  `5. Status Nodo` _Muestra las conexiones del NODO._
 
