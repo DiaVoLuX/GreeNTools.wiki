@@ -44,7 +44,7 @@ Dentro del archivo encontraras las siguientes opciones:
 ## Menú Selección Crypto
 Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
 
-![Menú Coin - GreeNTools](https://i.ibb.co/G7zTq9w/menu-coin.jpg)
+![Menú Coin - GreeNTools](https://i.ibb.co/3h0RkhW/menu-coin.jpg)
 
  **OPCIONES:**
  `1. CHIA`
@@ -62,7 +62,7 @@ Todos los menús de opciones son muy intuitivos y fáciles de utilizar.
 
 ## Menú Principal
 
-![Menú Principal - GreeNTools](https://i.ibb.co/j4fzwHW/menu-principal.jpg)
+![Menú Principal - GreeNTools](https://i.ibb.co/W0TGK6W/menu-principal.jpg)
 
  **OPCIONES:**
 
